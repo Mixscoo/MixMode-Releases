@@ -1,50 +1,50 @@
 {
-  "schema": 1,
-  "app": {
-    "version": "1.1.2",
-    "downloadUrl": "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.2/MixModeApp-win-x64-Setup.exe",
-    "sha256": "a39cf660c8066628beaf9be6ce3a84afc1c066fd2cb446d9056389f4f6423f84",
-    "notes": "Cooking Simulator 2 is now an official release: test-build labels removed after in-game testing. Windows x64; unsigned installer.",
-    "supportedTrainerProtocol": 1,
-    "portableUrl": "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.2/MixModeApp-win-x64-Portable.zip",
-    "updateChannel": "win-x64"
-  },
-  "games": [
-    {
-      "id": "cup-and-counter",
-      "name": "Cup & Counter",
-      "notes": "15 creator-tested features for the supported game 2.1.5 build. Exact binary and metadata validation required.",
-      "trainerVersion": "1.0.3",
-      "gameVersion": "2.1.5",
-      "downloadUrl": "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-cup-and-counter-v1.0.3/cup-and-counter-trainer-1.0.3.zip",
-      "sha256": "f96257665c93d566b9cd3938177b8ee9dad7d75c13bdd9315d262afd84cab6d2",
-      "userNotes": "Creator-tested features for game 2.1.5. Includes editable Development Points, staff tools and automatic running-game detection. Exact game build validation remains required.",
-      "minimumAppVersion": "1.0.0",
-      "protocolVersion": 1
-    },
-    {
-      "id": "cooking-simulator-2",
-      "name": "Cooking Simulator 2",
-      "notes": "Solo play only. Official release for Steam build 26103312; exact game build validation required.",
-      "trainerVersion": "0.1.7",
-      "gameVersion": "Steam build 26103312",
-      "downloadUrl": "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-cooking-simulator-2-v0.1.7/cooking-simulator-2-trainer-0.1.7.zip",
-      "sha256": "ef01a0bd1dc88d7e6c3bb907667f1f23362ce792cff73cd4b0fb12f21a6cbd02",
-      "userNotes": "Solo play only. Official release for Steam build 26103312, tested in-game. Upgrades earlier MixMode trainer support automatically.",
-      "minimumAppVersion": "1.1.0",
-      "protocolVersion": 1
-    },
-    {
-      "id": "nba-2k15",
-      "name": "NBA 2K15",
-      "notes": "Offline play only. Works with one exact NBA 2K15 game file (2014-10-07 build). Other versions are refused.",
-      "trainerVersion": "0.0.0",
-      "gameVersion": "",
-      "downloadUrl": "",
-      "sha256": "",
-      "userNotes": "",
-      "minimumAppVersion": "1.1.3",
-      "protocolVersion": 1
-    }
-  ]
+    "schema":  1,
+    "app":  {
+                "version":  "1.1.3",
+                "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.3/MixModeApp-win-x64-Setup.exe",
+                "sha256":  "36aa26090630b04f5fa26ad6995db7525c04cfbee6cd9612c0138f186d3d0070",
+                "notes":  "Adds NBA 2K15 (offline play, one exact 2014-10-07 game file). Windows x64; unsigned installer.",
+                "supportedTrainerProtocol":  1,
+                "portableUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.3/MixModeApp-win-x64-Portable.zip",
+                "updateChannel":  "win-x64"
+            },
+    "games":  [
+                  {
+                      "id":  "cup-and-counter",
+                      "name":  "Cup \u0026 Counter",
+                      "notes":  "15 creator-tested features for the supported game 2.1.5 build. Exact binary and metadata validation required.",
+                      "trainerVersion":  "1.0.3",
+                      "gameVersion":  "2.1.5",
+                      "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-cup-and-counter-v1.0.3/cup-and-counter-trainer-1.0.3.zip",
+                      "sha256":  "f96257665c93d566b9cd3938177b8ee9dad7d75c13bdd9315d262afd84cab6d2",
+                      "userNotes":  "Creator-tested features for game 2.1.5. Includes editable Development Points, staff tools and automatic running-game detection. Exact game build validation remains required.",
+                      "minimumAppVersion":  "1.0.0",
+                      "protocolVersion":  1
+                  },
+                  {
+                      "id":  "cooking-simulator-2",
+                      "name":  "Cooking Simulator 2",
+                      "notes":  "Solo play only. Official release for Steam build 26103312; exact game build validation required.",
+                      "trainerVersion":  "0.1.7",
+                      "gameVersion":  "Steam build 26103312",
+                      "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-cooking-simulator-2-v0.1.7/cooking-simulator-2-trainer-0.1.7.zip",
+                      "sha256":  "ef01a0bd1dc88d7e6c3bb907667f1f23362ce792cff73cd4b0fb12f21a6cbd02",
+                      "userNotes":  "Solo play only. Official release for Steam build 26103312, tested in-game. Upgrades earlier MixMode trainer support automatically.",
+                      "minimumAppVersion":  "1.1.0",
+                      "protocolVersion":  1
+                  },
+                  {
+                      "id":  "nba-2k15",
+                      "name":  "NBA 2K15",
+                      "notes":  "Offline play only. Works with one exact NBA 2K15 game file (2014-10-07 build). Other versions are refused.",
+                      "trainerVersion":  "0.0.0",
+                      "gameVersion":  "",
+                      "downloadUrl":  "",
+                      "sha256":  "",
+                      "userNotes":  "",
+                      "minimumAppVersion":  "1.1.3",
+                      "protocolVersion":  1
+                  }
+              ]
 }
