@@ -50,11 +50,11 @@
                       "id":  "pc-building-simulator-2",
                       "name":  "PC Building Simulator 2",
                       "notes":  "Offline career only. Works with one exact PC Building Simulator 2 game build (v1.17.02). Other versions are refused.",
-                      "trainerVersion":  "0.0.0",
-                      "gameVersion":  "",
-                      "downloadUrl":  "",
-                      "sha256":  "",
-                      "userNotes":  "",
+                      "trainerVersion":  "1.0.0",
+                      "gameVersion":  "v1.17.02 (Unity 6000.2.6f2)",
+                      "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-pc-building-simulator-2-v1.0.0/pc-building-simulator-2-trainer-1.0.0.zip",
+                      "sha256":  "7da111281be11599ba8d89767a3455266caa4198fdf63c3d0326443632e00d6f",
+                      "userNotes":  "Offline career only. Works with one exact PC Building Simulator 2 game build (v1.17.02). Other versions are refused.",
                       "minimumAppVersion":  "1.1.4",
                       "protocolVersion":  1
                   }
