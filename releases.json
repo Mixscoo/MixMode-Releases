@@ -62,11 +62,11 @@
                       "id":  "potato-please",
                       "name":  "Potato Please",
                       "notes":  "Single player. Works with one exact Potato Please game build (Steam build 26529021). Other versions are refused.",
-                      "trainerVersion":  "0.0.0",
-                      "gameVersion":  "",
-                      "downloadUrl":  "",
-                      "sha256":  "",
-                      "userNotes":  "",
+                      "trainerVersion":  "1.0.0",
+                      "gameVersion":  "Steam build 26529021 (Unity 6000.3.11f1)",
+                      "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/trainer-potato-please-v1.0.0/potato-please-trainer-1.0.0.zip",
+                      "sha256":  "fffca2641d198f5ff45169eff8aef75954ac962f382bedf5a9ba8c486952ac2c",
+                      "userNotes":  "Single player. Works with one exact Potato Please game build (Steam build 26529021). Other versions are refused. Steam leaderboard uploads are blocked while the trainer runs.",
                       "minimumAppVersion":  "1.1.6",
                       "protocolVersion":  1
                   }
