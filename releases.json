@@ -57,6 +57,18 @@
                       "userNotes":  "Offline career only. Works with one exact PC Building Simulator 2 game build (v1.17.02). Other versions are refused.",
                       "minimumAppVersion":  "1.1.4",
                       "protocolVersion":  1
+                  },
+                  {
+                      "id":  "potato-please",
+                      "name":  "Potato Please",
+                      "notes":  "Single player. Works with one exact Potato Please game build (Steam build 26529021). Other versions are refused.",
+                      "trainerVersion":  "0.0.0",
+                      "gameVersion":  "",
+                      "downloadUrl":  "",
+                      "sha256":  "",
+                      "userNotes":  "",
+                      "minimumAppVersion":  "1.1.6",
+                      "protocolVersion":  1
                   }
               ]
 }
