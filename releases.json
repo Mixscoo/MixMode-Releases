@@ -1,12 +1,12 @@
 {
     "schema":  1,
     "app":  {
-                "version":  "1.1.5",
-                "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.5/MixModeApp-win-x64-Setup.exe",
-                "sha256":  "dcfe957417d5d3c4d87ba88f9e14611dc2924d1bb1567a4642c592c8c04e1c96",
+                "version":  "1.1.6",
+                "downloadUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.6/MixModeApp-win-x64-Setup.exe",
+                "sha256":  "7c4595d1846d44b48e65e499ee124fac90ca11e5abc2e83042fa7d1b358e879d",
                 "notes":  "First official release. Cup \u0026 Counter trainer, automatic game detection, installation selection, desktop and in-game overlay controls, and automatic app updates. Windows x64; unsigned installer.",
                 "supportedTrainerProtocol":  1,
-                "portableUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.5/MixModeApp-win-x64-Portable.zip",
+                "portableUrl":  "https://github.com/Mixscoo/MixMode-Releases/releases/download/v1.1.6/MixModeApp-win-x64-Portable.zip",
                 "updateChannel":  "win-x64"
             },
     "games":  [
